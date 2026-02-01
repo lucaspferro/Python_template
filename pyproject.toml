@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nome-do-pacote"
+version = "0.1.0"
+description = "Descrição curta do pacote"
+authors = [{ name = "Seu Nome", email = "email@example.com" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "numpy>=1.20"
+]
+
+[project.scripts]
+nome-comando = "nome_do_pacote.core:main"
